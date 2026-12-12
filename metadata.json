@@ -1,0 +1,6 @@
+{
+  "name": "NETVISION PRO",
+  "description": "Intelligent PC Diagnostics & Network Discovery Suite — Real-time OS, hardware, network configuration, Nmap discovery, diagnostics, monitoring, and reporting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
